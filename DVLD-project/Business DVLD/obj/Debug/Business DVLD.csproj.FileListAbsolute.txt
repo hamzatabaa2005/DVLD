@@ -1,0 +1,27 @@
+C:\Users\Hamza\source\repos\DVLD Project (MYSOL)\Business DVLD\bin\Debug\Business DVLD.dll
+C:\Users\Hamza\source\repos\DVLD Project (MYSOL)\Business DVLD\bin\Debug\Business DVLD.pdb
+C:\Users\Hamza\source\repos\DVLD Project (MYSOL)\Business DVLD\bin\Debug\DataAccess DVLD.dll
+C:\Users\Hamza\source\repos\DVLD Project (MYSOL)\Business DVLD\bin\Debug\DataAccess DVLD.pdb
+C:\Users\Hamza\source\repos\DVLD Project (MYSOL)\Business DVLD\obj\Debug\Business DVLD.csproj.AssemblyReference.cache
+C:\Users\Hamza\source\repos\DVLD Project (MYSOL)\Business DVLD\obj\Debug\Business DVLD.csproj.CoreCompileInputs.cache
+C:\Users\Hamza\source\repos\DVLD Project (MYSOL)\Business DVLD\obj\Debug\Business.9A99E378.Up2Date
+C:\Users\Hamza\source\repos\DVLD Project (MYSOL)\Business DVLD\obj\Debug\Business DVLD.dll
+C:\Users\Hamza\source\repos\DVLD Project (MYSOL)\Business DVLD\obj\Debug\Business DVLD.pdb
+C:\Users\Hamza\source\repos\DVLD\Business DVLD\bin\Debug\Business DVLD.dll
+C:\Users\Hamza\source\repos\DVLD\Business DVLD\bin\Debug\Business DVLD.pdb
+C:\Users\Hamza\source\repos\DVLD\Business DVLD\bin\Debug\DataAccess DVLD.dll
+C:\Users\Hamza\source\repos\DVLD\Business DVLD\bin\Debug\DataAccess DVLD.pdb
+C:\Users\Hamza\source\repos\DVLD\Business DVLD\obj\Debug\Business DVLD.csproj.AssemblyReference.cache
+C:\Users\Hamza\source\repos\DVLD\Business DVLD\obj\Debug\Business DVLD.csproj.CoreCompileInputs.cache
+C:\Users\Hamza\source\repos\DVLD\Business DVLD\obj\Debug\Business.9A99E378.Up2Date
+C:\Users\Hamza\source\repos\DVLD\Business DVLD\obj\Debug\Business DVLD.dll
+C:\Users\Hamza\source\repos\DVLD\Business DVLD\obj\Debug\Business DVLD.pdb
+C:\Users\Hamza\Desktop\DVLD\Business DVLD\bin\Debug\Business DVLD.dll
+C:\Users\Hamza\Desktop\DVLD\Business DVLD\bin\Debug\Business DVLD.pdb
+C:\Users\Hamza\Desktop\DVLD\Business DVLD\bin\Debug\DataAccess DVLD.dll
+C:\Users\Hamza\Desktop\DVLD\Business DVLD\bin\Debug\DataAccess DVLD.pdb
+C:\Users\Hamza\Desktop\DVLD\Business DVLD\obj\Debug\Business DVLD.csproj.AssemblyReference.cache
+C:\Users\Hamza\Desktop\DVLD\Business DVLD\obj\Debug\Business DVLD.csproj.CoreCompileInputs.cache
+C:\Users\Hamza\Desktop\DVLD\Business DVLD\obj\Debug\Business.9A99E378.Up2Date
+C:\Users\Hamza\Desktop\DVLD\Business DVLD\obj\Debug\Business DVLD.dll
+C:\Users\Hamza\Desktop\DVLD\Business DVLD\obj\Debug\Business DVLD.pdb

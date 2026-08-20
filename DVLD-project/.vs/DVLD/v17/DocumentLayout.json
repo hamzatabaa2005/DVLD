@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Hamza\\Desktop\\DVLD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{323C5E4C-ADCB-4B13-8CA0-47AD40CCC81E}|DVLD\\DVLD.csproj|c:\\users\\hamza\\desktop\\dvld\\dvld\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{323C5E4C-ADCB-4B13-8CA0-47AD40CCC81E}|DVLD\\DVLD.csproj|solutionrelative:dvld\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{323C5E4C-ADCB-4B13-8CA0-47AD40CCC81E}|DVLD\\DVLD.csproj|c:\\users\\hamza\\desktop\\dvld\\dvld\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{323C5E4C-ADCB-4B13-8CA0-47AD40CCC81E}|DVLD\\DVLD.csproj|solutionrelative:dvld\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB9A9E80-F945-453B-94F1-925C0078AF72}|Business DVLD\\Business DVLD.csproj|c:\\users\\hamza\\desktop\\dvld\\business dvld\\clslocaldrivinglicenseapplications_view.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB9A9E80-F945-453B-94F1-925C0078AF72}|Business DVLD\\Business DVLD.csproj|solutionrelative:business dvld\\clslocaldrivinglicenseapplications_view.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C236A9D8-0C0F-4C61-8B31-ED0EFB8D0F8D}|DataAccess DVLD\\DataAccess DVLD.csproj|C:\\Users\\Hamza\\Desktop\\DVLD\\dataaccess dvld\\clsusersdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C236A9D8-0C0F-4C61-8B31-ED0EFB8D0F8D}|DataAccess DVLD\\DataAccess DVLD.csproj|solutionrelative:dataaccess dvld\\clsusersdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C236A9D8-0C0F-4C61-8B31-ED0EFB8D0F8D}|DataAccess DVLD\\DataAccess DVLD.csproj|C:\\Users\\Hamza\\Desktop\\DVLD\\dataaccess dvld\\clsdataaccesssettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C236A9D8-0C0F-4C61-8B31-ED0EFB8D0F8D}|DataAccess DVLD\\DataAccess DVLD.csproj|solutionrelative:dataaccess dvld\\clsdataaccesssettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmLogin.cs",
+              "DocumentMoniker": "C:\\Users\\Hamza\\Desktop\\DVLD\\DVLD\\frmLogin.cs",
+              "RelativeDocumentMoniker": "DVLD\\frmLogin.cs",
+              "ToolTip": "C:\\Users\\Hamza\\Desktop\\DVLD\\DVLD\\frmLogin.cs",
+              "RelativeToolTip": "DVLD\\frmLogin.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAewA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T06:50:32.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmLogin.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Hamza\\Desktop\\DVLD\\DVLD\\frmLogin.cs",
+              "RelativeDocumentMoniker": "DVLD\\frmLogin.cs",
+              "ToolTip": "C:\\Users\\Hamza\\Desktop\\DVLD\\DVLD\\frmLogin.cs [Design]",
+              "RelativeToolTip": "DVLD\\frmLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T06:50:30.044Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "clsLocalDrivingLicenseApplications_View.cs",
+              "DocumentMoniker": "C:\\Users\\Hamza\\Desktop\\DVLD\\Business DVLD\\clsLocalDrivingLicenseApplications_View.cs",
+              "RelativeDocumentMoniker": "Business DVLD\\clsLocalDrivingLicenseApplications_View.cs",
+              "ToolTip": "C:\\Users\\Hamza\\Desktop\\DVLD\\Business DVLD\\clsLocalDrivingLicenseApplications_View.cs",
+              "RelativeToolTip": "Business DVLD\\clsLocalDrivingLicenseApplications_View.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T15:42:07.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "clsUsersData.cs",
+              "DocumentMoniker": "C:\\Users\\Hamza\\Desktop\\DVLD\\DataAccess DVLD\\clsUsersData.cs",
+              "RelativeDocumentMoniker": "DataAccess DVLD\\clsUsersData.cs",
+              "ToolTip": "C:\\Users\\Hamza\\Desktop\\DVLD\\DataAccess DVLD\\clsUsersData.cs",
+              "RelativeToolTip": "DataAccess DVLD\\clsUsersData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T16:13:54.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "clsDataAccessSettings.cs",
+              "DocumentMoniker": "C:\\Users\\Hamza\\Desktop\\DVLD\\DataAccess DVLD\\clsDataAccessSettings.cs",
+              "RelativeDocumentMoniker": "DataAccess DVLD\\clsDataAccessSettings.cs",
+              "ToolTip": "C:\\Users\\Hamza\\Desktop\\DVLD\\DataAccess DVLD\\clsDataAccessSettings.cs",
+              "RelativeToolTip": "DataAccess DVLD\\clsDataAccessSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T16:12:31.81Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

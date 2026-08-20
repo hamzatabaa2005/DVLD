@@ -1,0 +1,18 @@
+C:\Users\Hamza\source\repos\DVLD Project (MYSOL)\DataAccess DVLD\bin\Debug\DataAccess DVLD.dll
+C:\Users\Hamza\source\repos\DVLD Project (MYSOL)\DataAccess DVLD\bin\Debug\DataAccess DVLD.pdb
+C:\Users\Hamza\source\repos\DVLD Project (MYSOL)\DataAccess DVLD\obj\Debug\DataAccess DVLD.csproj.AssemblyReference.cache
+C:\Users\Hamza\source\repos\DVLD Project (MYSOL)\DataAccess DVLD\obj\Debug\DataAccess DVLD.csproj.CoreCompileInputs.cache
+C:\Users\Hamza\source\repos\DVLD Project (MYSOL)\DataAccess DVLD\obj\Debug\DataAccess DVLD.dll
+C:\Users\Hamza\source\repos\DVLD Project (MYSOL)\DataAccess DVLD\obj\Debug\DataAccess DVLD.pdb
+C:\Users\Hamza\source\repos\DVLD\DataAccess DVLD\bin\Debug\DataAccess DVLD.dll
+C:\Users\Hamza\source\repos\DVLD\DataAccess DVLD\bin\Debug\DataAccess DVLD.pdb
+C:\Users\Hamza\source\repos\DVLD\DataAccess DVLD\obj\Debug\DataAccess DVLD.csproj.AssemblyReference.cache
+C:\Users\Hamza\source\repos\DVLD\DataAccess DVLD\obj\Debug\DataAccess DVLD.csproj.CoreCompileInputs.cache
+C:\Users\Hamza\source\repos\DVLD\DataAccess DVLD\obj\Debug\DataAccess DVLD.dll
+C:\Users\Hamza\source\repos\DVLD\DataAccess DVLD\obj\Debug\DataAccess DVLD.pdb
+C:\Users\Hamza\Desktop\DVLD\DataAccess DVLD\bin\Debug\DataAccess DVLD.dll
+C:\Users\Hamza\Desktop\DVLD\DataAccess DVLD\bin\Debug\DataAccess DVLD.pdb
+C:\Users\Hamza\Desktop\DVLD\DataAccess DVLD\obj\Debug\DataAccess DVLD.csproj.AssemblyReference.cache
+C:\Users\Hamza\Desktop\DVLD\DataAccess DVLD\obj\Debug\DataAccess DVLD.csproj.CoreCompileInputs.cache
+C:\Users\Hamza\Desktop\DVLD\DataAccess DVLD\obj\Debug\DataAccess DVLD.dll
+C:\Users\Hamza\Desktop\DVLD\DataAccess DVLD\obj\Debug\DataAccess DVLD.pdb
